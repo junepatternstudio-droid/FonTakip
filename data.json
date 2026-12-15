@@ -1,5 +1,5 @@
 {
-  "last_update": "14.12.2026 09:48",
+  "last_update": "15.12.2026 15:54",
   "market_liquidity": {
     "daily_inflow": 0,
     "daily_outflow": 0,
@@ -30,6 +30,6 @@
   },
   "tefas_debug": {
     "length": 245,
-    "sample": "<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: <13545013570270044861><br><br><a href='javascript:history.back();'>[Go Back]</body></html>"
+    "sample": "<html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: <13545013571100164590><br><br><a href='javascript:history.back();'>[Go Back]</body></html>"
   }
 }
